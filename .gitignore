@@ -1,0 +1,11 @@
+# Virtual Environment
+/common_env/
+
+# PyCharm
+.idea/
+
+# Python cache
+__pycache__/
+
+# Data files
+*.csv
